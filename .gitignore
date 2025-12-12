@@ -1,0 +1,10 @@
+# Binaries
+sleep
+sleep.exe
+
+# Object files
+*.o
+
+# OS junk
+.DS_Store
+Thumbs.db
